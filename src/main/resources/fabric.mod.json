@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "dragonmountain",
+	"version": "${version}",
+	"name": "Dragon Mountain",
+	"description": "A mod for the Dragon Mountain modpack!",
+	"authors": [
+		"MarcPgamer"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/dragonmountain/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.marcpgamer.dragonmountain.DragonMountain"
+		],
+		"client": [
+			"net.marcpgamer.dragonmountain.DragonMountainClient"
+		],
+		"fabric-datagen": [
+			"net.marcpgamer.dragonmountain.DragonMountainDataGenerator"
+		]
+	},
+	"mixins": [
+		"dragonmountain.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}
