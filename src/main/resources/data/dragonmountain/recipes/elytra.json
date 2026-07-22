@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "DSD",
+    "DFD",
+    "D D"
+  ],
+  "key": {
+    "D": {
+      "tag": "dragonmountain:dragon_scales"
+    },
+    "S": {
+      "item": "create:sturdy_sheet"
+    },
+    "F": {
+      "item": "minecraft:feather"
+    }
+  },
+  "result": {
+    "item": "minecraft:elytra"
+  }
+}
